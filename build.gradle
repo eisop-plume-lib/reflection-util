@@ -55,7 +55,7 @@ ext {
   }
 
   errorproneVersion = "2.54.0"
-  eisopVersion = "3.49.5-eisop1"
+  eisopVersion = "3.55.1-eisop2"
   isJava17orHigher = (useJdkVersionInt >= 17)
   isJava21orHigher = (useJdkVersionInt >= 21)
 }
